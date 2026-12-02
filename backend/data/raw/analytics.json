@@ -1,0 +1,6270 @@
+{
+  "metadata": {
+    "period": "January 2026",
+    "timezone": "Europe/London",
+    "decision_cutoff": "09:00",
+    "decision_rule": "Latest forecast published no later than the previous day's configured cutoff",
+    "actual_resolution": "30 minutes aggregated to hourly average MW",
+    "forecast_resolution": "Hourly",
+    "actual_records": 1488,
+    "forecast_records": 17904,
+    "hourly_actual_intervals": 744,
+    "selected_forecast_intervals": 744,
+    "matched_intervals": 744,
+    "unmatched_intervals": 0
+  },
+  "day_ahead_accuracy": {
+    "count": 744,
+    "mae_mw": 2142.12,
+    "rmse_mw": 2611.7,
+    "bias_mw": 1851.9,
+    "mean_actual_mw": 11580.74,
+    "mean_forecast_mw": 13432.64
+  },
+  "lead_time_accuracy": {
+    "0-12 hours": {
+      "count": 2976,
+      "mae_mw": 1807.81,
+      "rmse_mw": 2282.73,
+      "bias_mw": 1579.47,
+      "mean_actual_mw": 11589.19,
+      "mean_forecast_mw": 13168.66
+    },
+    "12-24 hours": {
+      "count": 2976,
+      "mae_mw": 2001.93,
+      "rmse_mw": 2481.23,
+      "bias_mw": 1814.68,
+      "mean_actual_mw": 11571.94,
+      "mean_forecast_mw": 13386.62
+    },
+    "24-36 hours": {
+      "count": 2954,
+      "mae_mw": 2117.74,
+      "rmse_mw": 2571.83,
+      "bias_mw": 1815.66,
+      "mean_actual_mw": 11565.75,
+      "mean_forecast_mw": 13381.41
+    },
+    "36-48 hours": {
+      "count": 2872,
+      "mae_mw": 2307.91,
+      "rmse_mw": 2839.72,
+      "bias_mw": 1955.72,
+      "mean_actual_mw": 11471.14,
+      "mean_forecast_mw": 13426.85
+    },
+    "48+ hours": {
+      "count": 2429,
+      "mae_mw": 2339.09,
+      "rmse_mw": 2954.98,
+      "bias_mw": 1393.84,
+      "mean_actual_mw": 11591.64,
+      "mean_forecast_mw": 12985.48
+    }
+  },
+  "daily_accuracy": {
+    "2026-01-01": {
+      "count": 24,
+      "mae_mw": 4207.54,
+      "rmse_mw": 4254.59,
+      "bias_mw": 4207.54,
+      "mean_actual_mw": 15371.96,
+      "mean_forecast_mw": 19579.5
+    },
+    "2026-01-02": {
+      "count": 24,
+      "mae_mw": 3109.92,
+      "rmse_mw": 3171.38,
+      "bias_mw": 3109.92,
+      "mean_actual_mw": 15169.08,
+      "mean_forecast_mw": 18279.0
+    },
+    "2026-01-03": {
+      "count": 24,
+      "mae_mw": 2102.21,
+      "rmse_mw": 2463.19,
+      "bias_mw": 2102.21,
+      "mean_actual_mw": 15251.21,
+      "mean_forecast_mw": 17353.42
+    },
+    "2026-01-04": {
+      "count": 24,
+      "mae_mw": 1146.54,
+      "rmse_mw": 1255.36,
+      "bias_mw": 1146.54,
+      "mean_actual_mw": 13343.17,
+      "mean_forecast_mw": 14489.71
+    },
+    "2026-01-05": {
+      "count": 24,
+      "mae_mw": 1331.69,
+      "rmse_mw": 1583.88,
+      "bias_mw": -55.85,
+      "mean_actual_mw": 9439.44,
+      "mean_forecast_mw": 9383.58
+    },
+    "2026-01-06": {
+      "count": 24,
+      "mae_mw": 2085.02,
+      "rmse_mw": 2444.52,
+      "bias_mw": 1835.31,
+      "mean_actual_mw": 9448.52,
+      "mean_forecast_mw": 11283.83
+    },
+    "2026-01-07": {
+      "count": 24,
+      "mae_mw": 1492.85,
+      "rmse_mw": 1733.57,
+      "bias_mw": 1468.06,
+      "mean_actual_mw": 12143.1,
+      "mean_forecast_mw": 13611.17
+    },
+    "2026-01-08": {
+      "count": 24,
+      "mae_mw": 1949.23,
+      "rmse_mw": 2153.41,
+      "bias_mw": 844.77,
+      "mean_actual_mw": 4528.06,
+      "mean_forecast_mw": 5372.83
+    },
+    "2026-01-09": {
+      "count": 24,
+      "mae_mw": 839.44,
+      "rmse_mw": 1074.6,
+      "bias_mw": 804.85,
+      "mean_actual_mw": 10756.94,
+      "mean_forecast_mw": 11561.79
+    },
+    "2026-01-10": {
+      "count": 24,
+      "mae_mw": 1101.23,
+      "rmse_mw": 1238.04,
+      "bias_mw": -86.15,
+      "mean_actual_mw": 8779.23,
+      "mean_forecast_mw": 8693.08
+    },
+    "2026-01-11": {
+      "count": 24,
+      "mae_mw": 4801.65,
+      "rmse_mw": 4853.41,
+      "bias_mw": 4801.65,
+      "mean_actual_mw": 13557.35,
+      "mean_forecast_mw": 18359.0
+    },
+    "2026-01-12": {
+      "count": 24,
+      "mae_mw": 4868.25,
+      "rmse_mw": 5120.92,
+      "bias_mw": 4868.25,
+      "mean_actual_mw": 14452.21,
+      "mean_forecast_mw": 19320.46
+    },
+    "2026-01-13": {
+      "count": 24,
+      "mae_mw": 1403.33,
+      "rmse_mw": 1584.49,
+      "bias_mw": 156.5,
+      "mean_actual_mw": 10068.46,
+      "mean_forecast_mw": 10224.96
+    },
+    "2026-01-14": {
+      "count": 24,
+      "mae_mw": 1077.44,
+      "rmse_mw": 1236.07,
+      "bias_mw": -84.19,
+      "mean_actual_mw": 9670.65,
+      "mean_forecast_mw": 9586.46
+    },
+    "2026-01-15": {
+      "count": 24,
+      "mae_mw": 1041.83,
+      "rmse_mw": 1149.26,
+      "bias_mw": 1041.83,
+      "mean_actual_mw": 10567.75,
+      "mean_forecast_mw": 11609.58
+    },
+    "2026-01-16": {
+      "count": 24,
+      "mae_mw": 782.75,
+      "rmse_mw": 926.0,
+      "bias_mw": 351.96,
+      "mean_actual_mw": 7578.46,
+      "mean_forecast_mw": 7930.42
+    },
+    "2026-01-17": {
+      "count": 24,
+      "mae_mw": 1726.79,
+      "rmse_mw": 1802.16,
+      "bias_mw": 1726.79,
+      "mean_actual_mw": 5646.96,
+      "mean_forecast_mw": 7373.75
+    },
+    "2026-01-18": {
+      "count": 24,
+      "mae_mw": 1554.83,
+      "rmse_mw": 1611.31,
+      "bias_mw": 1554.83,
+      "mean_actual_mw": 4976.96,
+      "mean_forecast_mw": 6531.79
+    },
+    "2026-01-19": {
+      "count": 24,
+      "mae_mw": 736.15,
+      "rmse_mw": 812.63,
+      "bias_mw": -730.06,
+      "mean_actual_mw": 6526.06,
+      "mean_forecast_mw": 5796.0
+    },
+    "2026-01-20": {
+      "count": 24,
+      "mae_mw": 1054.62,
+      "rmse_mw": 1438.87,
+      "bias_mw": 351.83,
+      "mean_actual_mw": 15130.25,
+      "mean_forecast_mw": 15482.08
+    },
+    "2026-01-21": {
+      "count": 24,
+      "mae_mw": 3658.31,
+      "rmse_mw": 3766.53,
+      "bias_mw": 3658.31,
+      "mean_actual_mw": 15731.69,
+      "mean_forecast_mw": 19390.0
+    },
+    "2026-01-22": {
+      "count": 24,
+      "mae_mw": 2666.38,
+      "rmse_mw": 2781.35,
+      "bias_mw": 2666.38,
+      "mean_actual_mw": 16188.62,
+      "mean_forecast_mw": 18855.0
+    },
+    "2026-01-23": {
+      "count": 24,
+      "mae_mw": 1514.83,
+      "rmse_mw": 1600.07,
+      "bias_mw": 1514.83,
+      "mean_actual_mw": 16146.42,
+      "mean_forecast_mw": 17661.25
+    },
+    "2026-01-24": {
+      "count": 24,
+      "mae_mw": 1925.94,
+      "rmse_mw": 2213.27,
+      "bias_mw": 1925.94,
+      "mean_actual_mw": 15867.19,
+      "mean_forecast_mw": 17793.12
+    },
+    "2026-01-25": {
+      "count": 24,
+      "mae_mw": 1891.25,
+      "rmse_mw": 2041.99,
+      "bias_mw": 1891.25,
+      "mean_actual_mw": 13602.25,
+      "mean_forecast_mw": 15493.5
+    },
+    "2026-01-26": {
+      "count": 24,
+      "mae_mw": 1980.88,
+      "rmse_mw": 2206.42,
+      "bias_mw": 1980.88,
+      "mean_actual_mw": 10439.88,
+      "mean_forecast_mw": 12420.75
+    },
+    "2026-01-27": {
+      "count": 24,
+      "mae_mw": 3479.1,
+      "rmse_mw": 3578.44,
+      "bias_mw": 3479.1,
+      "mean_actual_mw": 16408.52,
+      "mean_forecast_mw": 19887.62
+    },
+    "2026-01-28": {
+      "count": 24,
+      "mae_mw": 5374.79,
+      "rmse_mw": 5399.4,
+      "bias_mw": 5374.79,
+      "mean_actual_mw": 5759.79,
+      "mean_forecast_mw": 11134.58
+    },
+    "2026-01-29": {
+      "count": 24,
+      "mae_mw": 1739.04,
+      "rmse_mw": 1775.06,
+      "bias_mw": 1739.04,
+      "mean_actual_mw": 10192.46,
+      "mean_forecast_mw": 11931.5
+    },
+    "2026-01-30": {
+      "count": 24,
+      "mae_mw": 1371.73,
+      "rmse_mw": 1590.67,
+      "bias_mw": 1371.73,
+      "mean_actual_mw": 15837.06,
+      "mean_forecast_mw": 17208.79
+    },
+    "2026-01-31": {
+      "count": 24,
+      "mae_mw": 2390.17,
+      "rmse_mw": 2490.49,
+      "bias_mw": 2390.17,
+      "mean_actual_mw": 10423.17,
+      "mean_forecast_mw": 12813.33
+    }
+  },
+  "hourly_comparison": [
+    {
+      "start_time": "2026-01-01T00:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 13814.5,
+      "forecast_mw": 19412.0,
+      "error_mw": 5597.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-01T01:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 14056.5,
+      "forecast_mw": 19620.0,
+      "error_mw": 5563.5,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-01T02:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 14380.0,
+      "forecast_mw": 19553.0,
+      "error_mw": 5173.0,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-01T03:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15103.0,
+      "forecast_mw": 19340.0,
+      "error_mw": 4237.0,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-01T04:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15349.5,
+      "forecast_mw": 19198.0,
+      "error_mw": 3848.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-01T05:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15402.5,
+      "forecast_mw": 19138.0,
+      "error_mw": 3735.5,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-01T06:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15404.0,
+      "forecast_mw": 19264.0,
+      "error_mw": 3860.0,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-01T07:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15350.5,
+      "forecast_mw": 19395.0,
+      "error_mw": 4044.5,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-01T08:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15598.5,
+      "forecast_mw": 19512.0,
+      "error_mw": 3913.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-01T09:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15534.5,
+      "forecast_mw": 19428.0,
+      "error_mw": 3893.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-01T10:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15924.0,
+      "forecast_mw": 19448.0,
+      "error_mw": 3524.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-01T11:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 16295.5,
+      "forecast_mw": 19589.0,
+      "error_mw": 3293.5,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-01T12:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 16330.0,
+      "forecast_mw": 19764.0,
+      "error_mw": 3434.0,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-01T13:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 16160.5,
+      "forecast_mw": 19946.0,
+      "error_mw": 3785.5,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-01T14:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15926.5,
+      "forecast_mw": 20005.0,
+      "error_mw": 4078.5,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-01T15:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15172.5,
+      "forecast_mw": 19991.0,
+      "error_mw": 4818.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-01T16:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15194.0,
+      "forecast_mw": 20028.0,
+      "error_mw": 4834.0,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-01T17:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15117.0,
+      "forecast_mw": 19974.0,
+      "error_mw": 4857.0,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-01T18:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15380.0,
+      "forecast_mw": 19942.0,
+      "error_mw": 4562.0,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-01T19:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15468.0,
+      "forecast_mw": 19797.0,
+      "error_mw": 4329.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-01T20:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15243.0,
+      "forecast_mw": 19627.0,
+      "error_mw": 4384.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-01T21:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15580.5,
+      "forecast_mw": 19485.0,
+      "error_mw": 3904.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-01T22:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15584.0,
+      "forecast_mw": 19307.0,
+      "error_mw": 3723.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-01T23:00:00+00:00",
+      "publish_time": "2025-12-31T07:30:00Z",
+      "actual_mw": 15558.0,
+      "forecast_mw": 19145.0,
+      "error_mw": 3587.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-02T00:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 15366.5,
+      "forecast_mw": 18781.0,
+      "error_mw": 3414.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-02T01:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 15681.0,
+      "forecast_mw": 18793.0,
+      "error_mw": 3112.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-02T02:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 15875.0,
+      "forecast_mw": 18802.0,
+      "error_mw": 2927.0,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-02T03:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 16110.5,
+      "forecast_mw": 18847.0,
+      "error_mw": 2736.5,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-02T04:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 16061.0,
+      "forecast_mw": 18895.0,
+      "error_mw": 2834.0,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-02T05:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 15888.0,
+      "forecast_mw": 18869.0,
+      "error_mw": 2981.0,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-02T06:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 15154.0,
+      "forecast_mw": 18803.0,
+      "error_mw": 3649.0,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-02T07:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 15088.0,
+      "forecast_mw": 18654.0,
+      "error_mw": 3566.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-02T08:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 15661.5,
+      "forecast_mw": 18338.0,
+      "error_mw": 2676.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-02T09:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 15544.5,
+      "forecast_mw": 18148.0,
+      "error_mw": 2603.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-02T10:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 15360.0,
+      "forecast_mw": 17948.0,
+      "error_mw": 2588.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-02T11:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 15466.0,
+      "forecast_mw": 17629.0,
+      "error_mw": 2163.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-02T12:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 14757.5,
+      "forecast_mw": 17541.0,
+      "error_mw": 2783.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-02T13:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 15339.0,
+      "forecast_mw": 17605.0,
+      "error_mw": 2266.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-02T14:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 15513.0,
+      "forecast_mw": 17712.0,
+      "error_mw": 2199.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-02T15:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 15568.5,
+      "forecast_mw": 17776.0,
+      "error_mw": 2207.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-02T16:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 14595.0,
+      "forecast_mw": 17859.0,
+      "error_mw": 3264.0,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-02T17:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 14952.5,
+      "forecast_mw": 18097.0,
+      "error_mw": 3144.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-02T18:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 14474.5,
+      "forecast_mw": 18281.0,
+      "error_mw": 3806.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-02T19:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 14663.0,
+      "forecast_mw": 18269.0,
+      "error_mw": 3606.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-02T20:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 14276.5,
+      "forecast_mw": 18202.0,
+      "error_mw": 3925.5,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-02T21:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 14524.5,
+      "forecast_mw": 18241.0,
+      "error_mw": 3716.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-02T22:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 13970.5,
+      "forecast_mw": 18293.0,
+      "error_mw": 4322.5,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-02T23:00:00+00:00",
+      "publish_time": "2026-01-01T07:30:00Z",
+      "actual_mw": 14167.5,
+      "forecast_mw": 18313.0,
+      "error_mw": 4145.5,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-03T00:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 14505.0,
+      "forecast_mw": 18711.0,
+      "error_mw": 4206.0,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-03T01:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 14710.5,
+      "forecast_mw": 18809.0,
+      "error_mw": 4098.5,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-03T02:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 14681.0,
+      "forecast_mw": 18929.0,
+      "error_mw": 4248.0,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-03T03:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 14918.0,
+      "forecast_mw": 18992.0,
+      "error_mw": 4074.0,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-03T04:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15037.0,
+      "forecast_mw": 18898.0,
+      "error_mw": 3861.0,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-03T05:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15187.0,
+      "forecast_mw": 18700.0,
+      "error_mw": 3513.0,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-03T06:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15442.0,
+      "forecast_mw": 18572.0,
+      "error_mw": 3130.0,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-03T07:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15217.0,
+      "forecast_mw": 18181.0,
+      "error_mw": 2964.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-03T08:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15200.5,
+      "forecast_mw": 17693.0,
+      "error_mw": 2492.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-03T09:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15192.5,
+      "forecast_mw": 17310.0,
+      "error_mw": 2117.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-03T10:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15884.0,
+      "forecast_mw": 16985.0,
+      "error_mw": 1101.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-03T11:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15845.5,
+      "forecast_mw": 16810.0,
+      "error_mw": 964.5,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-03T12:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15492.5,
+      "forecast_mw": 16741.0,
+      "error_mw": 1248.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-03T13:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15385.5,
+      "forecast_mw": 16833.0,
+      "error_mw": 1447.5,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-03T14:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15055.5,
+      "forecast_mw": 16946.0,
+      "error_mw": 1890.5,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-03T15:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15800.0,
+      "forecast_mw": 16919.0,
+      "error_mw": 1119.0,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-03T16:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15723.5,
+      "forecast_mw": 16895.0,
+      "error_mw": 1171.5,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-03T17:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15451.0,
+      "forecast_mw": 16931.0,
+      "error_mw": 1480.0,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-03T18:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15586.5,
+      "forecast_mw": 16795.0,
+      "error_mw": 1208.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-03T19:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15072.5,
+      "forecast_mw": 16489.0,
+      "error_mw": 1416.5,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-03T20:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15032.0,
+      "forecast_mw": 16127.0,
+      "error_mw": 1095.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-03T21:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 14918.5,
+      "forecast_mw": 15856.0,
+      "error_mw": 937.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-03T22:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15387.0,
+      "forecast_mw": 15760.0,
+      "error_mw": 373.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-03T23:00:00+00:00",
+      "publish_time": "2026-01-02T07:30:00Z",
+      "actual_mw": 15304.5,
+      "forecast_mw": 15600.0,
+      "error_mw": 295.5,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-04T00:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 14994.0,
+      "forecast_mw": 16572.0,
+      "error_mw": 1578.0,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-04T01:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 14938.5,
+      "forecast_mw": 16413.0,
+      "error_mw": 1474.5,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-04T02:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 14812.0,
+      "forecast_mw": 16072.0,
+      "error_mw": 1260.0,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-04T03:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 14520.5,
+      "forecast_mw": 15716.0,
+      "error_mw": 1195.5,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-04T04:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 14458.5,
+      "forecast_mw": 15564.0,
+      "error_mw": 1105.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-04T05:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 14489.5,
+      "forecast_mw": 15478.0,
+      "error_mw": 988.5,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-04T06:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 14190.0,
+      "forecast_mw": 15230.0,
+      "error_mw": 1040.0,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-04T07:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 13952.5,
+      "forecast_mw": 14959.0,
+      "error_mw": 1006.5,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-04T08:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 13863.0,
+      "forecast_mw": 14717.0,
+      "error_mw": 854.0,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-04T09:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 13727.5,
+      "forecast_mw": 14532.0,
+      "error_mw": 804.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-04T10:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 13736.5,
+      "forecast_mw": 14320.0,
+      "error_mw": 583.5,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-04T11:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 13554.5,
+      "forecast_mw": 14014.0,
+      "error_mw": 459.5,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-04T12:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 13670.5,
+      "forecast_mw": 13753.0,
+      "error_mw": 82.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-04T13:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 13408.0,
+      "forecast_mw": 13748.0,
+      "error_mw": 340.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-04T14:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 13154.0,
+      "forecast_mw": 13743.0,
+      "error_mw": 589.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-04T15:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 12693.5,
+      "forecast_mw": 13640.0,
+      "error_mw": 946.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-04T16:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 12537.0,
+      "forecast_mw": 13731.0,
+      "error_mw": 1194.0,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-04T17:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 12027.0,
+      "forecast_mw": 13947.0,
+      "error_mw": 1920.0,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-04T18:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 12023.0,
+      "forecast_mw": 14146.0,
+      "error_mw": 2123.0,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-04T19:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 12531.0,
+      "forecast_mw": 14058.0,
+      "error_mw": 1527.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-04T20:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 12212.5,
+      "forecast_mw": 13808.0,
+      "error_mw": 1595.5,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-04T21:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 11860.5,
+      "forecast_mw": 13435.0,
+      "error_mw": 1574.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-04T22:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 11798.0,
+      "forecast_mw": 13107.0,
+      "error_mw": 1309.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-04T23:00:00+00:00",
+      "publish_time": "2026-01-03T07:30:00Z",
+      "actual_mw": 11084.0,
+      "forecast_mw": 13050.0,
+      "error_mw": 1966.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-05T00:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 10650.5,
+      "forecast_mw": 12848.0,
+      "error_mw": 2197.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-05T01:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 10643.0,
+      "forecast_mw": 12514.0,
+      "error_mw": 1871.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-05T02:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 10258.0,
+      "forecast_mw": 12141.0,
+      "error_mw": 1883.0,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-05T03:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 10473.0,
+      "forecast_mw": 12018.0,
+      "error_mw": 1545.0,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-05T04:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 10410.5,
+      "forecast_mw": 11854.0,
+      "error_mw": 1443.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-05T05:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 10621.5,
+      "forecast_mw": 11433.0,
+      "error_mw": 811.5,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-05T06:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 10675.5,
+      "forecast_mw": 10837.0,
+      "error_mw": 161.5,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-05T07:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 9571.0,
+      "forecast_mw": 10418.0,
+      "error_mw": 847.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-05T08:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 9393.5,
+      "forecast_mw": 9914.0,
+      "error_mw": 520.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-05T09:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 9635.0,
+      "forecast_mw": 9306.0,
+      "error_mw": -329.0,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-05T10:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 9777.0,
+      "forecast_mw": 8858.0,
+      "error_mw": -919.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-05T11:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 10328.0,
+      "forecast_mw": 8288.0,
+      "error_mw": -2040.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-05T12:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 10533.5,
+      "forecast_mw": 7790.0,
+      "error_mw": -2743.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-05T13:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 10524.0,
+      "forecast_mw": 7657.0,
+      "error_mw": -2867.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-05T14:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 9964.5,
+      "forecast_mw": 7600.0,
+      "error_mw": -2364.5,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-05T15:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 9851.0,
+      "forecast_mw": 7743.0,
+      "error_mw": -2108.0,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-05T16:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 9581.0,
+      "forecast_mw": 7903.0,
+      "error_mw": -1678.0,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-05T17:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 9323.0,
+      "forecast_mw": 7994.0,
+      "error_mw": -1329.0,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-05T18:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 8324.5,
+      "forecast_mw": 8097.0,
+      "error_mw": -227.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-05T19:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 7939.0,
+      "forecast_mw": 8002.0,
+      "error_mw": 63.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-05T20:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 8017.0,
+      "forecast_mw": 7972.0,
+      "error_mw": -45.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-05T21:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 7493.0,
+      "forecast_mw": 7881.0,
+      "error_mw": 388.0,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-05T22:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 6455.0,
+      "forecast_mw": 8020.0,
+      "error_mw": 1565.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-05T23:00:00+00:00",
+      "publish_time": "2026-01-04T07:30:00Z",
+      "actual_mw": 6104.5,
+      "forecast_mw": 8118.0,
+      "error_mw": 2013.5,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-06T00:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 5711.0,
+      "forecast_mw": 6448.0,
+      "error_mw": 737.0,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-06T01:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 5014.0,
+      "forecast_mw": 6723.0,
+      "error_mw": 1709.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-06T02:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 4050.0,
+      "forecast_mw": 7016.0,
+      "error_mw": 2966.0,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-06T03:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 3608.5,
+      "forecast_mw": 7534.0,
+      "error_mw": 3925.5,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-06T04:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 4444.5,
+      "forecast_mw": 8230.0,
+      "error_mw": 3785.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-06T05:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 4582.0,
+      "forecast_mw": 8637.0,
+      "error_mw": 4055.0,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-06T06:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 5443.5,
+      "forecast_mw": 9028.0,
+      "error_mw": 3584.5,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-06T07:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 5580.0,
+      "forecast_mw": 9242.0,
+      "error_mw": 3662.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-06T08:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 6007.5,
+      "forecast_mw": 9470.0,
+      "error_mw": 3462.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-06T09:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 6333.0,
+      "forecast_mw": 9760.0,
+      "error_mw": 3427.0,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-06T10:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 6765.0,
+      "forecast_mw": 10022.0,
+      "error_mw": 3257.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-06T11:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 7756.0,
+      "forecast_mw": 10478.0,
+      "error_mw": 2722.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-06T12:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 9498.0,
+      "forecast_mw": 11181.0,
+      "error_mw": 1683.0,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-06T13:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 10303.0,
+      "forecast_mw": 11755.0,
+      "error_mw": 1452.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-06T14:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 10528.5,
+      "forecast_mw": 12354.0,
+      "error_mw": 1825.5,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-06T15:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 11297.0,
+      "forecast_mw": 13063.0,
+      "error_mw": 1766.0,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-06T16:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 12445.0,
+      "forecast_mw": 13611.0,
+      "error_mw": 1166.0,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-06T17:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 13416.5,
+      "forecast_mw": 14117.0,
+      "error_mw": 700.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-06T18:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 14389.5,
+      "forecast_mw": 14473.0,
+      "error_mw": 83.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-06T19:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 15357.0,
+      "forecast_mw": 14678.0,
+      "error_mw": -679.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-06T20:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 15936.5,
+      "forecast_mw": 15013.0,
+      "error_mw": -923.5,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-06T21:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 16638.0,
+      "forecast_mw": 15571.0,
+      "error_mw": -1067.0,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-06T22:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 16335.0,
+      "forecast_mw": 16008.0,
+      "error_mw": -327.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-06T23:00:00+00:00",
+      "publish_time": "2026-01-05T07:30:00Z",
+      "actual_mw": 15325.5,
+      "forecast_mw": 16400.0,
+      "error_mw": 1074.5,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-07T00:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 14769.5,
+      "forecast_mw": 17037.0,
+      "error_mw": 2267.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-07T01:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 14894.5,
+      "forecast_mw": 17402.0,
+      "error_mw": 2507.5,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-07T02:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 14840.5,
+      "forecast_mw": 17465.0,
+      "error_mw": 2624.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-07T03:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 14626.5,
+      "forecast_mw": 17272.0,
+      "error_mw": 2645.5,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-07T04:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 14579.5,
+      "forecast_mw": 16882.0,
+      "error_mw": 2302.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-07T05:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 13634.0,
+      "forecast_mw": 16512.0,
+      "error_mw": 2878.0,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-07T06:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 13031.0,
+      "forecast_mw": 16198.0,
+      "error_mw": 3167.0,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-07T07:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 13548.0,
+      "forecast_mw": 15739.0,
+      "error_mw": 2191.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-07T08:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 14757.0,
+      "forecast_mw": 15081.0,
+      "error_mw": 324.0,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-07T09:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 15207.5,
+      "forecast_mw": 14910.0,
+      "error_mw": -297.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-07T10:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 14789.0,
+      "forecast_mw": 14793.0,
+      "error_mw": 4.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-07T11:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 14207.5,
+      "forecast_mw": 14577.0,
+      "error_mw": 369.5,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-07T12:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 13244.5,
+      "forecast_mw": 14095.0,
+      "error_mw": 850.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-07T13:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 12303.5,
+      "forecast_mw": 13586.0,
+      "error_mw": 1282.5,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-07T14:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 11914.0,
+      "forecast_mw": 13212.0,
+      "error_mw": 1298.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-07T15:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 11354.0,
+      "forecast_mw": 12712.0,
+      "error_mw": 1358.0,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-07T16:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 11083.0,
+      "forecast_mw": 12158.0,
+      "error_mw": 1075.0,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-07T17:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 10933.5,
+      "forecast_mw": 11784.0,
+      "error_mw": 850.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-07T18:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 10265.0,
+      "forecast_mw": 10997.0,
+      "error_mw": 732.0,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-07T19:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 9259.0,
+      "forecast_mw": 10263.0,
+      "error_mw": 1004.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-07T20:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 8411.0,
+      "forecast_mw": 9441.0,
+      "error_mw": 1030.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-07T21:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 7406.5,
+      "forecast_mw": 8753.0,
+      "error_mw": 1346.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-07T22:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 6584.0,
+      "forecast_mw": 8214.0,
+      "error_mw": 1630.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-07T23:00:00+00:00",
+      "publish_time": "2026-01-06T07:30:00Z",
+      "actual_mw": 5792.0,
+      "forecast_mw": 7585.0,
+      "error_mw": 1793.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-08T00:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 4964.5,
+      "forecast_mw": 5660.0,
+      "error_mw": 695.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-08T01:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 3923.0,
+      "forecast_mw": 5417.0,
+      "error_mw": 1494.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-08T02:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 2900.5,
+      "forecast_mw": 5284.0,
+      "error_mw": 2383.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-08T03:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 2314.5,
+      "forecast_mw": 5254.0,
+      "error_mw": 2939.5,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-08T04:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 2285.0,
+      "forecast_mw": 5172.0,
+      "error_mw": 2887.0,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-08T05:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 2222.5,
+      "forecast_mw": 5088.0,
+      "error_mw": 2865.5,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-08T06:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 1878.0,
+      "forecast_mw": 4894.0,
+      "error_mw": 3016.0,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-08T07:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 1867.5,
+      "forecast_mw": 4570.0,
+      "error_mw": 2702.5,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-08T08:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 1928.5,
+      "forecast_mw": 4228.0,
+      "error_mw": 2299.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-08T09:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 2222.5,
+      "forecast_mw": 4067.0,
+      "error_mw": 1844.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-08T10:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 2045.0,
+      "forecast_mw": 3999.0,
+      "error_mw": 1954.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-08T11:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 1772.0,
+      "forecast_mw": 3769.0,
+      "error_mw": 1997.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-08T12:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 1711.5,
+      "forecast_mw": 3487.0,
+      "error_mw": 1775.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-08T13:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 1858.0,
+      "forecast_mw": 3283.0,
+      "error_mw": 1425.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-08T14:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 2162.0,
+      "forecast_mw": 3161.0,
+      "error_mw": 999.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-08T15:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 2898.5,
+      "forecast_mw": 3254.0,
+      "error_mw": 355.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-08T16:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 4311.5,
+      "forecast_mw": 3668.0,
+      "error_mw": -643.5,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-08T17:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 6196.5,
+      "forecast_mw": 4397.0,
+      "error_mw": -1799.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-08T18:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 8592.0,
+      "forecast_mw": 5349.0,
+      "error_mw": -3243.0,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-08T19:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 10041.0,
+      "forecast_mw": 6491.0,
+      "error_mw": -3550.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-08T20:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 10654.5,
+      "forecast_mw": 7840.0,
+      "error_mw": -2814.5,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-08T21:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 10444.0,
+      "forecast_mw": 9241.0,
+      "error_mw": -1203.0,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-08T22:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 9954.0,
+      "forecast_mw": 10367.0,
+      "error_mw": 413.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-08T23:00:00+00:00",
+      "publish_time": "2026-01-07T07:30:00Z",
+      "actual_mw": 9526.5,
+      "forecast_mw": 11008.0,
+      "error_mw": 1481.5,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-09T00:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 9428.5,
+      "forecast_mw": 11671.0,
+      "error_mw": 2242.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-09T01:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 9793.0,
+      "forecast_mw": 11701.0,
+      "error_mw": 1908.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-09T02:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 10409.5,
+      "forecast_mw": 11727.0,
+      "error_mw": 1317.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-09T03:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 9967.5,
+      "forecast_mw": 11632.0,
+      "error_mw": 1664.5,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-09T04:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 9531.0,
+      "forecast_mw": 11450.0,
+      "error_mw": 1919.0,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-09T05:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 9635.0,
+      "forecast_mw": 11227.0,
+      "error_mw": 1592.0,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-09T06:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 9745.5,
+      "forecast_mw": 11096.0,
+      "error_mw": 1350.5,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-09T07:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 10093.0,
+      "forecast_mw": 11227.0,
+      "error_mw": 1134.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-09T08:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 10377.0,
+      "forecast_mw": 11339.0,
+      "error_mw": 962.0,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-09T09:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 11155.5,
+      "forecast_mw": 11316.0,
+      "error_mw": 160.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-09T10:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 11370.5,
+      "forecast_mw": 11311.0,
+      "error_mw": -59.5,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-09T11:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 11385.0,
+      "forecast_mw": 11322.0,
+      "error_mw": -63.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-09T12:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 11366.0,
+      "forecast_mw": 11357.0,
+      "error_mw": -9.0,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-09T13:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 10927.5,
+      "forecast_mw": 11467.0,
+      "error_mw": 539.5,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-09T14:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 10870.0,
+      "forecast_mw": 11487.0,
+      "error_mw": 617.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-09T15:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 10722.5,
+      "forecast_mw": 11567.0,
+      "error_mw": 844.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-09T16:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 10749.5,
+      "forecast_mw": 11749.0,
+      "error_mw": 999.5,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-09T17:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 10930.0,
+      "forecast_mw": 11883.0,
+      "error_mw": 953.0,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-09T18:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 11154.5,
+      "forecast_mw": 11944.0,
+      "error_mw": 789.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-09T19:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 11507.0,
+      "forecast_mw": 11993.0,
+      "error_mw": 486.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-09T20:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 11713.0,
+      "forecast_mw": 11965.0,
+      "error_mw": 252.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-09T21:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 11971.0,
+      "forecast_mw": 11838.0,
+      "error_mw": -133.0,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-09T22:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 11812.5,
+      "forecast_mw": 11670.0,
+      "error_mw": -142.5,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-09T23:00:00+00:00",
+      "publish_time": "2026-01-08T07:30:00Z",
+      "actual_mw": 11552.0,
+      "forecast_mw": 11544.0,
+      "error_mw": -8.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-10T00:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 11294.5,
+      "forecast_mw": 11542.0,
+      "error_mw": 247.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-10T01:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 10905.5,
+      "forecast_mw": 11474.0,
+      "error_mw": 568.5,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-10T02:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 10434.5,
+      "forecast_mw": 11282.0,
+      "error_mw": 847.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-10T03:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 10184.5,
+      "forecast_mw": 10928.0,
+      "error_mw": 743.5,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-10T04:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 9785.0,
+      "forecast_mw": 10720.0,
+      "error_mw": 935.0,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-10T05:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 9120.0,
+      "forecast_mw": 10506.0,
+      "error_mw": 1386.0,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-10T06:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 8978.0,
+      "forecast_mw": 10118.0,
+      "error_mw": 1140.0,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-10T07:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 8917.0,
+      "forecast_mw": 10126.0,
+      "error_mw": 1209.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-10T08:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 8639.5,
+      "forecast_mw": 9864.0,
+      "error_mw": 1224.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-10T09:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 8215.0,
+      "forecast_mw": 9686.0,
+      "error_mw": 1471.0,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-10T10:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 8072.5,
+      "forecast_mw": 9367.0,
+      "error_mw": 1294.5,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-10T11:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 7707.5,
+      "forecast_mw": 8749.0,
+      "error_mw": 1041.5,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-10T12:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 7879.0,
+      "forecast_mw": 7945.0,
+      "error_mw": 66.0,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-10T13:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 8138.5,
+      "forecast_mw": 7325.0,
+      "error_mw": -813.5,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-10T14:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 8067.0,
+      "forecast_mw": 6882.0,
+      "error_mw": -1185.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-10T15:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 8075.5,
+      "forecast_mw": 6627.0,
+      "error_mw": -1448.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-10T16:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 8171.5,
+      "forecast_mw": 6526.0,
+      "error_mw": -1645.5,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-10T17:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 8054.5,
+      "forecast_mw": 6416.0,
+      "error_mw": -1638.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-10T18:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 8654.5,
+      "forecast_mw": 6409.0,
+      "error_mw": -2245.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-10T19:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 8648.5,
+      "forecast_mw": 6507.0,
+      "error_mw": -2141.5,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-10T20:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 8484.0,
+      "forecast_mw": 6782.0,
+      "error_mw": -1702.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-10T21:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 8035.5,
+      "forecast_mw": 7173.0,
+      "error_mw": -862.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-10T22:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 8171.0,
+      "forecast_mw": 7605.0,
+      "error_mw": -566.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-10T23:00:00+00:00",
+      "publish_time": "2026-01-09T07:30:00Z",
+      "actual_mw": 8068.5,
+      "forecast_mw": 8075.0,
+      "error_mw": 6.5,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-11T00:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 8214.0,
+      "forecast_mw": 12050.0,
+      "error_mw": 3836.0,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-11T01:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 8387.0,
+      "forecast_mw": 13190.0,
+      "error_mw": 4803.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-11T02:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 9074.5,
+      "forecast_mw": 14369.0,
+      "error_mw": 5294.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-11T03:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 10205.5,
+      "forecast_mw": 15581.0,
+      "error_mw": 5375.5,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-11T04:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 11058.5,
+      "forecast_mw": 16538.0,
+      "error_mw": 5479.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-11T05:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 11641.5,
+      "forecast_mw": 17259.0,
+      "error_mw": 5617.5,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-11T06:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 12209.5,
+      "forecast_mw": 17926.0,
+      "error_mw": 5716.5,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-11T07:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 12641.0,
+      "forecast_mw": 18326.0,
+      "error_mw": 5685.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-11T08:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 13572.5,
+      "forecast_mw": 18582.0,
+      "error_mw": 5009.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-11T09:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 14264.5,
+      "forecast_mw": 18774.0,
+      "error_mw": 4509.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-11T10:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 14898.5,
+      "forecast_mw": 18995.0,
+      "error_mw": 4096.5,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-11T11:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 15482.0,
+      "forecast_mw": 19248.0,
+      "error_mw": 3766.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-11T12:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 15399.0,
+      "forecast_mw": 19492.0,
+      "error_mw": 4093.0,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-11T13:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 15680.5,
+      "forecast_mw": 19493.0,
+      "error_mw": 3812.5,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-11T14:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 15920.0,
+      "forecast_mw": 19855.0,
+      "error_mw": 3935.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-11T15:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 15865.5,
+      "forecast_mw": 20032.0,
+      "error_mw": 4166.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-11T16:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 15808.5,
+      "forecast_mw": 20203.0,
+      "error_mw": 4394.5,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-11T17:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 15874.5,
+      "forecast_mw": 20257.0,
+      "error_mw": 4382.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-11T18:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 15982.0,
+      "forecast_mw": 20194.0,
+      "error_mw": 4212.0,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-11T19:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 15443.5,
+      "forecast_mw": 20118.0,
+      "error_mw": 4674.5,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-11T20:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 14684.5,
+      "forecast_mw": 20044.0,
+      "error_mw": 5359.5,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-11T21:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 14456.5,
+      "forecast_mw": 20004.0,
+      "error_mw": 5547.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-11T22:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 14493.0,
+      "forecast_mw": 20013.0,
+      "error_mw": 5520.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-11T23:00:00+00:00",
+      "publish_time": "2026-01-10T07:30:00Z",
+      "actual_mw": 14120.0,
+      "forecast_mw": 20073.0,
+      "error_mw": 5953.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-12T00:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14032.0,
+      "forecast_mw": 20790.0,
+      "error_mw": 6758.0,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-12T01:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14072.0,
+      "forecast_mw": 20942.0,
+      "error_mw": 6870.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-12T02:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14120.5,
+      "forecast_mw": 20876.0,
+      "error_mw": 6755.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-12T03:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14163.0,
+      "forecast_mw": 20809.0,
+      "error_mw": 6646.0,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-12T04:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14224.5,
+      "forecast_mw": 20729.0,
+      "error_mw": 6504.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-12T05:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14022.0,
+      "forecast_mw": 20583.0,
+      "error_mw": 6561.0,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-12T06:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14038.5,
+      "forecast_mw": 20435.0,
+      "error_mw": 6396.5,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-12T07:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14528.0,
+      "forecast_mw": 20310.0,
+      "error_mw": 5782.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-12T08:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14778.5,
+      "forecast_mw": 20199.0,
+      "error_mw": 5420.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-12T09:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14892.0,
+      "forecast_mw": 20159.0,
+      "error_mw": 5267.0,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-12T10:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14842.0,
+      "forecast_mw": 20116.0,
+      "error_mw": 5274.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-12T11:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14689.5,
+      "forecast_mw": 20026.0,
+      "error_mw": 5336.5,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-12T12:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14504.5,
+      "forecast_mw": 19882.0,
+      "error_mw": 5377.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-12T13:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14127.0,
+      "forecast_mw": 19643.0,
+      "error_mw": 5516.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-12T14:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14295.5,
+      "forecast_mw": 19290.0,
+      "error_mw": 4994.5,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-12T15:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14220.0,
+      "forecast_mw": 18923.0,
+      "error_mw": 4703.0,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-12T16:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14515.0,
+      "forecast_mw": 18536.0,
+      "error_mw": 4021.0,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-12T17:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14804.0,
+      "forecast_mw": 18235.0,
+      "error_mw": 3431.0,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-12T18:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14926.0,
+      "forecast_mw": 18014.0,
+      "error_mw": 3088.0,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-12T19:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 15293.5,
+      "forecast_mw": 17757.0,
+      "error_mw": 2463.5,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-12T20:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 15356.0,
+      "forecast_mw": 17414.0,
+      "error_mw": 2058.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-12T21:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14708.0,
+      "forecast_mw": 17035.0,
+      "error_mw": 2327.0,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-12T22:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 14029.5,
+      "forecast_mw": 16658.0,
+      "error_mw": 2628.5,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-12T23:00:00+00:00",
+      "publish_time": "2026-01-11T07:30:00Z",
+      "actual_mw": 13671.5,
+      "forecast_mw": 16330.0,
+      "error_mw": 2658.5,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-13T00:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 12996.0,
+      "forecast_mw": 13852.0,
+      "error_mw": 856.0,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-13T01:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 12006.5,
+      "forecast_mw": 13167.0,
+      "error_mw": 1160.5,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-13T02:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 10945.5,
+      "forecast_mw": 12528.0,
+      "error_mw": 1582.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-13T03:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 10036.0,
+      "forecast_mw": 11885.0,
+      "error_mw": 1849.0,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-13T04:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 9071.5,
+      "forecast_mw": 11192.0,
+      "error_mw": 2120.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-13T05:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 7702.5,
+      "forecast_mw": 10500.0,
+      "error_mw": 2797.5,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-13T06:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 6888.5,
+      "forecast_mw": 9901.0,
+      "error_mw": 3012.5,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-13T07:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 7621.0,
+      "forecast_mw": 9415.0,
+      "error_mw": 1794.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-13T08:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 8168.0,
+      "forecast_mw": 9223.0,
+      "error_mw": 1055.0,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-13T09:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 8339.0,
+      "forecast_mw": 9250.0,
+      "error_mw": 911.0,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-13T10:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 9401.5,
+      "forecast_mw": 9334.0,
+      "error_mw": -67.5,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-13T11:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 10198.5,
+      "forecast_mw": 9288.0,
+      "error_mw": -910.5,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-13T12:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 10502.0,
+      "forecast_mw": 9113.0,
+      "error_mw": -1389.0,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-13T13:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 10382.5,
+      "forecast_mw": 8976.0,
+      "error_mw": -1406.5,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-13T14:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 10430.0,
+      "forecast_mw": 9044.0,
+      "error_mw": -1386.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-13T15:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 11360.5,
+      "forecast_mw": 9146.0,
+      "error_mw": -2214.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-13T16:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 11356.5,
+      "forecast_mw": 9365.0,
+      "error_mw": -1991.5,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-13T17:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 11487.5,
+      "forecast_mw": 9504.0,
+      "error_mw": -1983.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-13T18:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 11414.0,
+      "forecast_mw": 9662.0,
+      "error_mw": -1752.0,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-13T19:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 11370.0,
+      "forecast_mw": 10012.0,
+      "error_mw": -1358.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-13T20:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 10641.0,
+      "forecast_mw": 10138.0,
+      "error_mw": -503.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-13T21:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 9972.5,
+      "forecast_mw": 10176.0,
+      "error_mw": 203.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-13T22:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 9867.0,
+      "forecast_mw": 10366.0,
+      "error_mw": 499.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-13T23:00:00+00:00",
+      "publish_time": "2026-01-12T07:30:00Z",
+      "actual_mw": 9485.0,
+      "forecast_mw": 10362.0,
+      "error_mw": 877.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-14T00:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 9261.0,
+      "forecast_mw": 10823.0,
+      "error_mw": 1562.0,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-14T01:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 9203.0,
+      "forecast_mw": 10582.0,
+      "error_mw": 1379.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-14T02:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 8802.5,
+      "forecast_mw": 10406.0,
+      "error_mw": 1603.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-14T03:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 8611.0,
+      "forecast_mw": 10189.0,
+      "error_mw": 1578.0,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-14T04:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 7817.5,
+      "forecast_mw": 9761.0,
+      "error_mw": 1943.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-14T05:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 7150.0,
+      "forecast_mw": 9183.0,
+      "error_mw": 2033.0,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-14T06:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 7257.5,
+      "forecast_mw": 8519.0,
+      "error_mw": 1261.5,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-14T07:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 7653.5,
+      "forecast_mw": 7803.0,
+      "error_mw": 149.5,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-14T08:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 7703.5,
+      "forecast_mw": 7191.0,
+      "error_mw": -512.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-14T09:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 7868.0,
+      "forecast_mw": 6836.0,
+      "error_mw": -1032.0,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-14T10:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 7857.5,
+      "forecast_mw": 6754.0,
+      "error_mw": -1103.5,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-14T11:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 7851.5,
+      "forecast_mw": 6770.0,
+      "error_mw": -1081.5,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-14T12:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 8052.0,
+      "forecast_mw": 6821.0,
+      "error_mw": -1231.0,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-14T13:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 8253.0,
+      "forecast_mw": 6999.0,
+      "error_mw": -1254.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-14T14:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 8875.5,
+      "forecast_mw": 7268.0,
+      "error_mw": -1607.5,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-14T15:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 9242.0,
+      "forecast_mw": 7670.0,
+      "error_mw": -1572.0,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-14T16:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 9889.5,
+      "forecast_mw": 8413.0,
+      "error_mw": -1476.5,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-14T17:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 10881.5,
+      "forecast_mw": 9443.0,
+      "error_mw": -1438.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-14T18:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 11815.5,
+      "forecast_mw": 10664.0,
+      "error_mw": -1151.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-14T19:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 12433.0,
+      "forecast_mw": 12047.0,
+      "error_mw": -386.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-14T20:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 13177.0,
+      "forecast_mw": 13111.0,
+      "error_mw": -66.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-14T21:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 13877.0,
+      "forecast_mw": 13850.0,
+      "error_mw": -27.0,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-14T22:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 14326.0,
+      "forecast_mw": 14342.0,
+      "error_mw": 16.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-14T23:00:00+00:00",
+      "publish_time": "2026-01-13T07:30:00Z",
+      "actual_mw": 14237.0,
+      "forecast_mw": 14630.0,
+      "error_mw": 393.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-15T00:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 14456.5,
+      "forecast_mw": 15834.0,
+      "error_mw": 1377.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-15T01:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 14358.0,
+      "forecast_mw": 15478.0,
+      "error_mw": 1120.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-15T02:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 14368.0,
+      "forecast_mw": 15066.0,
+      "error_mw": 698.0,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-15T03:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 14139.0,
+      "forecast_mw": 14655.0,
+      "error_mw": 516.0,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-15T04:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 13807.0,
+      "forecast_mw": 14497.0,
+      "error_mw": 690.0,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-15T05:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 13546.5,
+      "forecast_mw": 14419.0,
+      "error_mw": 872.5,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-15T06:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 13387.0,
+      "forecast_mw": 14017.0,
+      "error_mw": 630.0,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-15T07:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 13169.0,
+      "forecast_mw": 13411.0,
+      "error_mw": 242.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-15T08:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 12510.5,
+      "forecast_mw": 12931.0,
+      "error_mw": 420.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-15T09:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 12193.0,
+      "forecast_mw": 12576.0,
+      "error_mw": 383.0,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-15T10:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 10555.0,
+      "forecast_mw": 12081.0,
+      "error_mw": 1526.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-15T11:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 9765.5,
+      "forecast_mw": 11578.0,
+      "error_mw": 1812.5,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-15T12:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 9790.5,
+      "forecast_mw": 11049.0,
+      "error_mw": 1258.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-15T13:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 8807.0,
+      "forecast_mw": 10378.0,
+      "error_mw": 1571.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-15T14:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 8324.0,
+      "forecast_mw": 9619.0,
+      "error_mw": 1295.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-15T15:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 8545.0,
+      "forecast_mw": 9050.0,
+      "error_mw": 505.0,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-15T16:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 8460.5,
+      "forecast_mw": 8864.0,
+      "error_mw": 403.5,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-15T17:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 8135.0,
+      "forecast_mw": 8870.0,
+      "error_mw": 735.0,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-15T18:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 7632.5,
+      "forecast_mw": 8962.0,
+      "error_mw": 1329.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-15T19:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 7615.0,
+      "forecast_mw": 9130.0,
+      "error_mw": 1515.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-15T20:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 7387.5,
+      "forecast_mw": 9059.0,
+      "error_mw": 1671.5,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-15T21:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 7783.5,
+      "forecast_mw": 9049.0,
+      "error_mw": 1265.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-15T22:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 7558.0,
+      "forecast_mw": 9091.0,
+      "error_mw": 1533.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-15T23:00:00+00:00",
+      "publish_time": "2026-01-14T07:30:00Z",
+      "actual_mw": 7332.5,
+      "forecast_mw": 8966.0,
+      "error_mw": 1633.5,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-16T00:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 7335.5,
+      "forecast_mw": 7398.0,
+      "error_mw": 62.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-16T01:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 7084.0,
+      "forecast_mw": 7008.0,
+      "error_mw": -76.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-16T02:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 6919.5,
+      "forecast_mw": 6731.0,
+      "error_mw": -188.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-16T03:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 7162.5,
+      "forecast_mw": 6555.0,
+      "error_mw": -607.5,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-16T04:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 6886.5,
+      "forecast_mw": 6355.0,
+      "error_mw": -531.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-16T05:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 6077.5,
+      "forecast_mw": 6288.0,
+      "error_mw": 210.5,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-16T06:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 5228.5,
+      "forecast_mw": 6242.0,
+      "error_mw": 1013.5,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-16T07:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 5840.0,
+      "forecast_mw": 6338.0,
+      "error_mw": 498.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-16T08:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 5778.5,
+      "forecast_mw": 6594.0,
+      "error_mw": 815.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-16T09:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 6450.0,
+      "forecast_mw": 7064.0,
+      "error_mw": 614.0,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-16T10:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 7789.0,
+      "forecast_mw": 7566.0,
+      "error_mw": -223.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-16T11:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 8585.5,
+      "forecast_mw": 7814.0,
+      "error_mw": -771.5,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-16T12:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 8766.5,
+      "forecast_mw": 7779.0,
+      "error_mw": -987.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-16T13:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 8779.0,
+      "forecast_mw": 7612.0,
+      "error_mw": -1167.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-16T14:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 8182.0,
+      "forecast_mw": 7565.0,
+      "error_mw": -617.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-16T15:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 7473.5,
+      "forecast_mw": 7827.0,
+      "error_mw": 353.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-16T16:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 7297.5,
+      "forecast_mw": 8377.0,
+      "error_mw": 1079.5,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-16T17:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 7365.5,
+      "forecast_mw": 8977.0,
+      "error_mw": 1611.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-16T18:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 8392.5,
+      "forecast_mw": 9511.0,
+      "error_mw": 1118.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-16T19:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 9206.5,
+      "forecast_mw": 9961.0,
+      "error_mw": 754.5,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-16T20:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 9020.0,
+      "forecast_mw": 10267.0,
+      "error_mw": 1247.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-16T21:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 8273.5,
+      "forecast_mw": 10375.0,
+      "error_mw": 2101.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-16T22:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 8824.5,
+      "forecast_mw": 10207.0,
+      "error_mw": 1382.5,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-16T23:00:00+00:00",
+      "publish_time": "2026-01-15T07:30:00Z",
+      "actual_mw": 9165.0,
+      "forecast_mw": 9919.0,
+      "error_mw": 754.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-17T00:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 8901.5,
+      "forecast_mw": 9368.0,
+      "error_mw": 466.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-17T01:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 8604.5,
+      "forecast_mw": 9559.0,
+      "error_mw": 954.5,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-17T02:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 8034.0,
+      "forecast_mw": 9761.0,
+      "error_mw": 1727.0,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-17T03:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 7687.5,
+      "forecast_mw": 9902.0,
+      "error_mw": 2214.5,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-17T04:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 7894.5,
+      "forecast_mw": 9928.0,
+      "error_mw": 2033.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-17T05:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 7862.0,
+      "forecast_mw": 9768.0,
+      "error_mw": 1906.0,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-17T06:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 8027.5,
+      "forecast_mw": 9611.0,
+      "error_mw": 1583.5,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-17T07:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 7651.0,
+      "forecast_mw": 9512.0,
+      "error_mw": 1861.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-17T08:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 6813.5,
+      "forecast_mw": 9176.0,
+      "error_mw": 2362.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-17T09:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 6014.5,
+      "forecast_mw": 8574.0,
+      "error_mw": 2559.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-17T10:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 5432.0,
+      "forecast_mw": 8044.0,
+      "error_mw": 2612.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-17T11:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 5289.0,
+      "forecast_mw": 7475.0,
+      "error_mw": 2186.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-17T12:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 4847.5,
+      "forecast_mw": 6786.0,
+      "error_mw": 1938.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-17T13:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 4078.0,
+      "forecast_mw": 6231.0,
+      "error_mw": 2153.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-17T14:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 3933.5,
+      "forecast_mw": 5875.0,
+      "error_mw": 1941.5,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-17T15:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 3932.5,
+      "forecast_mw": 5645.0,
+      "error_mw": 1712.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-17T16:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 4028.0,
+      "forecast_mw": 5470.0,
+      "error_mw": 1442.0,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-17T17:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 3955.0,
+      "forecast_mw": 5290.0,
+      "error_mw": 1335.0,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-17T18:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 3931.5,
+      "forecast_mw": 5597.0,
+      "error_mw": 1665.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-17T19:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 3771.0,
+      "forecast_mw": 5608.0,
+      "error_mw": 1837.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-17T20:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 3780.0,
+      "forecast_mw": 5399.0,
+      "error_mw": 1619.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-17T21:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 3872.5,
+      "forecast_mw": 5100.0,
+      "error_mw": 1227.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-17T22:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 3636.0,
+      "forecast_mw": 4761.0,
+      "error_mw": 1125.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-17T23:00:00+00:00",
+      "publish_time": "2026-01-16T07:30:00Z",
+      "actual_mw": 3550.0,
+      "forecast_mw": 4530.0,
+      "error_mw": 980.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-18T00:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 3090.0,
+      "forecast_mw": 4252.0,
+      "error_mw": 1162.0,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-18T01:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 2710.0,
+      "forecast_mw": 4176.0,
+      "error_mw": 1466.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-18T02:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 2741.0,
+      "forecast_mw": 4254.0,
+      "error_mw": 1513.0,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-18T03:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 2914.0,
+      "forecast_mw": 4445.0,
+      "error_mw": 1531.0,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-18T04:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 3155.5,
+      "forecast_mw": 4793.0,
+      "error_mw": 1637.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-18T05:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 3841.5,
+      "forecast_mw": 5217.0,
+      "error_mw": 1375.5,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-18T06:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 4064.0,
+      "forecast_mw": 5656.0,
+      "error_mw": 1592.0,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-18T07:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 4428.0,
+      "forecast_mw": 6132.0,
+      "error_mw": 1704.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-18T08:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 4965.5,
+      "forecast_mw": 6437.0,
+      "error_mw": 1471.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-18T09:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 4779.5,
+      "forecast_mw": 6760.0,
+      "error_mw": 1980.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-18T10:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 5302.5,
+      "forecast_mw": 7072.0,
+      "error_mw": 1769.5,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-18T11:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 5605.5,
+      "forecast_mw": 7182.0,
+      "error_mw": 1576.5,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-18T12:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 5609.0,
+      "forecast_mw": 7030.0,
+      "error_mw": 1421.0,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-18T13:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 5803.0,
+      "forecast_mw": 6814.0,
+      "error_mw": 1011.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-18T14:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 5688.0,
+      "forecast_mw": 6765.0,
+      "error_mw": 1077.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-18T15:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 5769.0,
+      "forecast_mw": 6955.0,
+      "error_mw": 1186.0,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-18T16:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 5644.0,
+      "forecast_mw": 7224.0,
+      "error_mw": 1580.0,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-18T17:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 5979.0,
+      "forecast_mw": 7661.0,
+      "error_mw": 1682.0,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-18T18:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 6028.5,
+      "forecast_mw": 8141.0,
+      "error_mw": 2112.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-18T19:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 5857.0,
+      "forecast_mw": 8342.0,
+      "error_mw": 2485.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-18T20:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 5863.5,
+      "forecast_mw": 8265.0,
+      "error_mw": 2401.5,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-18T21:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 6253.0,
+      "forecast_mw": 8080.0,
+      "error_mw": 1827.0,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-18T22:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 6536.5,
+      "forecast_mw": 7766.0,
+      "error_mw": 1229.5,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-18T23:00:00+00:00",
+      "publish_time": "2026-01-17T07:30:00Z",
+      "actual_mw": 6819.5,
+      "forecast_mw": 7344.0,
+      "error_mw": 524.5,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-19T00:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 6593.0,
+      "forecast_mw": 6035.0,
+      "error_mw": -558.0,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-19T01:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 5550.0,
+      "forecast_mw": 5623.0,
+      "error_mw": 73.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-19T02:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 5647.5,
+      "forecast_mw": 5317.0,
+      "error_mw": -330.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-19T03:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 5851.0,
+      "forecast_mw": 5210.0,
+      "error_mw": -641.0,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-19T04:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 5741.5,
+      "forecast_mw": 5195.0,
+      "error_mw": -546.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-19T05:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 5689.0,
+      "forecast_mw": 5084.0,
+      "error_mw": -605.0,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-19T06:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 5768.5,
+      "forecast_mw": 4939.0,
+      "error_mw": -829.5,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-19T07:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 5730.5,
+      "forecast_mw": 4898.0,
+      "error_mw": -832.5,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-19T08:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 5538.0,
+      "forecast_mw": 4940.0,
+      "error_mw": -598.0,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-19T09:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 5309.0,
+      "forecast_mw": 4916.0,
+      "error_mw": -393.0,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-19T10:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 5378.5,
+      "forecast_mw": 4828.0,
+      "error_mw": -550.5,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-19T11:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 5486.0,
+      "forecast_mw": 4765.0,
+      "error_mw": -721.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-19T12:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 5459.5,
+      "forecast_mw": 4610.0,
+      "error_mw": -849.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-19T13:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 5344.5,
+      "forecast_mw": 4366.0,
+      "error_mw": -978.5,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-19T14:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 4976.5,
+      "forecast_mw": 4217.0,
+      "error_mw": -759.5,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-19T15:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 5156.5,
+      "forecast_mw": 4337.0,
+      "error_mw": -819.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-19T16:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 5711.5,
+      "forecast_mw": 4718.0,
+      "error_mw": -993.5,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-19T17:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 6266.0,
+      "forecast_mw": 5186.0,
+      "error_mw": -1080.0,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-19T18:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 7138.5,
+      "forecast_mw": 6348.0,
+      "error_mw": -790.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-19T19:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 8063.5,
+      "forecast_mw": 7433.0,
+      "error_mw": -630.5,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-19T20:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 8707.0,
+      "forecast_mw": 8242.0,
+      "error_mw": -465.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-19T21:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 9267.0,
+      "forecast_mw": 8818.0,
+      "error_mw": -449.0,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-19T22:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 10737.0,
+      "forecast_mw": 9343.0,
+      "error_mw": -1394.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-19T23:00:00+00:00",
+      "publish_time": "2026-01-18T07:30:00Z",
+      "actual_mw": 11515.5,
+      "forecast_mw": 9736.0,
+      "error_mw": -1779.5,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-20T00:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 12427.5,
+      "forecast_mw": 11822.0,
+      "error_mw": -605.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-20T01:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 12625.5,
+      "forecast_mw": 12148.0,
+      "error_mw": -477.5,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-20T02:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 12654.0,
+      "forecast_mw": 12461.0,
+      "error_mw": -193.0,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-20T03:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 12884.5,
+      "forecast_mw": 12717.0,
+      "error_mw": -167.5,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-20T04:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 12981.5,
+      "forecast_mw": 12965.0,
+      "error_mw": -16.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-20T05:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 13632.5,
+      "forecast_mw": 13124.0,
+      "error_mw": -508.5,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-20T06:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 13555.0,
+      "forecast_mw": 13336.0,
+      "error_mw": -219.0,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-20T07:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 14199.0,
+      "forecast_mw": 13669.0,
+      "error_mw": -530.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-20T08:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 14867.5,
+      "forecast_mw": 13976.0,
+      "error_mw": -891.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-20T09:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 14422.0,
+      "forecast_mw": 14275.0,
+      "error_mw": -147.0,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-20T10:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 14709.5,
+      "forecast_mw": 14542.0,
+      "error_mw": -167.5,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-20T11:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 15164.0,
+      "forecast_mw": 14668.0,
+      "error_mw": -496.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-20T12:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 15987.5,
+      "forecast_mw": 14802.0,
+      "error_mw": -1185.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-20T13:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 16028.5,
+      "forecast_mw": 15031.0,
+      "error_mw": -997.5,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-20T14:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 16512.0,
+      "forecast_mw": 15361.0,
+      "error_mw": -1151.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-20T15:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 16725.0,
+      "forecast_mw": 16045.0,
+      "error_mw": -680.0,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-20T16:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 16511.0,
+      "forecast_mw": 16998.0,
+      "error_mw": 487.0,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-20T17:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 16887.5,
+      "forecast_mw": 17884.0,
+      "error_mw": 996.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-20T18:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 16939.0,
+      "forecast_mw": 18503.0,
+      "error_mw": 1564.0,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-20T19:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 16981.0,
+      "forecast_mw": 19001.0,
+      "error_mw": 2020.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-20T20:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 16918.5,
+      "forecast_mw": 19339.0,
+      "error_mw": 2420.5,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-20T21:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 16604.0,
+      "forecast_mw": 19501.0,
+      "error_mw": 2897.0,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-20T22:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 16605.5,
+      "forecast_mw": 19654.0,
+      "error_mw": 3048.5,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-20T23:00:00+00:00",
+      "publish_time": "2026-01-19T07:30:00Z",
+      "actual_mw": 16304.0,
+      "forecast_mw": 19748.0,
+      "error_mw": 3444.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-21T00:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 15856.0,
+      "forecast_mw": 19793.0,
+      "error_mw": 3937.0,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-21T01:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 15391.0,
+      "forecast_mw": 19576.0,
+      "error_mw": 4185.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-21T02:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 14974.5,
+      "forecast_mw": 19305.0,
+      "error_mw": 4330.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-21T03:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 14416.0,
+      "forecast_mw": 18928.0,
+      "error_mw": 4512.0,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-21T04:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 13781.0,
+      "forecast_mw": 18537.0,
+      "error_mw": 4756.0,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-21T05:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 13354.0,
+      "forecast_mw": 18198.0,
+      "error_mw": 4844.0,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-21T06:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 13067.5,
+      "forecast_mw": 17898.0,
+      "error_mw": 4830.5,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-21T07:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 12909.0,
+      "forecast_mw": 17726.0,
+      "error_mw": 4817.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-21T08:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 14020.5,
+      "forecast_mw": 17630.0,
+      "error_mw": 3609.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-21T09:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 14693.0,
+      "forecast_mw": 17694.0,
+      "error_mw": 3001.0,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-21T10:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 15875.5,
+      "forecast_mw": 17879.0,
+      "error_mw": 2003.5,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-21T11:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 16132.0,
+      "forecast_mw": 18220.0,
+      "error_mw": 2088.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-21T12:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 16419.0,
+      "forecast_mw": 18581.0,
+      "error_mw": 2162.0,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-21T13:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 16956.5,
+      "forecast_mw": 19158.0,
+      "error_mw": 2201.5,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-21T14:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 16821.0,
+      "forecast_mw": 19633.0,
+      "error_mw": 2812.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-21T15:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 16785.5,
+      "forecast_mw": 20136.0,
+      "error_mw": 3350.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-21T16:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 16432.5,
+      "forecast_mw": 20607.0,
+      "error_mw": 4174.5,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-21T17:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 16530.5,
+      "forecast_mw": 20918.0,
+      "error_mw": 4387.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-21T18:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 16958.5,
+      "forecast_mw": 21027.0,
+      "error_mw": 4068.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-21T19:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 17003.0,
+      "forecast_mw": 21064.0,
+      "error_mw": 4061.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-21T20:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 17171.0,
+      "forecast_mw": 21014.0,
+      "error_mw": 3843.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-21T21:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 17530.0,
+      "forecast_mw": 20806.0,
+      "error_mw": 3276.0,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-21T22:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 17370.0,
+      "forecast_mw": 20588.0,
+      "error_mw": 3218.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-21T23:00:00+00:00",
+      "publish_time": "2026-01-20T07:30:00Z",
+      "actual_mw": 17113.0,
+      "forecast_mw": 20444.0,
+      "error_mw": 3331.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-22T00:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 16815.5,
+      "forecast_mw": 19746.0,
+      "error_mw": 2930.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-22T01:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 16559.5,
+      "forecast_mw": 19600.0,
+      "error_mw": 3040.5,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-22T02:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 15963.5,
+      "forecast_mw": 19427.0,
+      "error_mw": 3463.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-22T03:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 15789.0,
+      "forecast_mw": 19288.0,
+      "error_mw": 3499.0,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-22T04:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 15614.0,
+      "forecast_mw": 19140.0,
+      "error_mw": 3526.0,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-22T05:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 15444.5,
+      "forecast_mw": 18973.0,
+      "error_mw": 3528.5,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-22T06:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 15646.5,
+      "forecast_mw": 18775.0,
+      "error_mw": 3128.5,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-22T07:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 15478.0,
+      "forecast_mw": 18558.0,
+      "error_mw": 3080.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-22T08:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 15702.5,
+      "forecast_mw": 18478.0,
+      "error_mw": 2775.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-22T09:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 15550.5,
+      "forecast_mw": 18566.0,
+      "error_mw": 3015.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-22T10:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 14985.5,
+      "forecast_mw": 18666.0,
+      "error_mw": 3680.5,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-22T11:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 15037.0,
+      "forecast_mw": 18737.0,
+      "error_mw": 3700.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-22T12:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 15483.0,
+      "forecast_mw": 18871.0,
+      "error_mw": 3388.0,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-22T13:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 16015.5,
+      "forecast_mw": 18987.0,
+      "error_mw": 2971.5,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-22T14:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 16351.0,
+      "forecast_mw": 19104.0,
+      "error_mw": 2753.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-22T15:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 16904.5,
+      "forecast_mw": 19205.0,
+      "error_mw": 2300.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-22T16:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 17223.5,
+      "forecast_mw": 19268.0,
+      "error_mw": 2044.5,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-22T17:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 17427.0,
+      "forecast_mw": 19258.0,
+      "error_mw": 1831.0,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-22T18:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 17586.5,
+      "forecast_mw": 19179.0,
+      "error_mw": 1592.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-22T19:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 17281.5,
+      "forecast_mw": 18905.0,
+      "error_mw": 1623.5,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-22T20:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 17071.0,
+      "forecast_mw": 18529.0,
+      "error_mw": 1458.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-22T21:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 16728.5,
+      "forecast_mw": 18047.0,
+      "error_mw": 1318.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-22T22:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 16234.0,
+      "forecast_mw": 17730.0,
+      "error_mw": 1496.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-22T23:00:00+00:00",
+      "publish_time": "2026-01-21T07:30:00Z",
+      "actual_mw": 15635.0,
+      "forecast_mw": 17483.0,
+      "error_mw": 1848.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-23T00:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 15125.5,
+      "forecast_mw": 17877.0,
+      "error_mw": 2751.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-23T01:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 14925.0,
+      "forecast_mw": 17393.0,
+      "error_mw": 2468.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-23T02:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 14861.0,
+      "forecast_mw": 17038.0,
+      "error_mw": 2177.0,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-23T03:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 14426.0,
+      "forecast_mw": 16630.0,
+      "error_mw": 2204.0,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-23T04:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 14428.0,
+      "forecast_mw": 16212.0,
+      "error_mw": 1784.0,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-23T05:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 14652.0,
+      "forecast_mw": 16043.0,
+      "error_mw": 1391.0,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-23T06:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 14968.0,
+      "forecast_mw": 16167.0,
+      "error_mw": 1199.0,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-23T07:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 15461.0,
+      "forecast_mw": 16630.0,
+      "error_mw": 1169.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-23T08:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 15981.0,
+      "forecast_mw": 17216.0,
+      "error_mw": 1235.0,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-23T09:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 15963.5,
+      "forecast_mw": 17760.0,
+      "error_mw": 1796.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-23T10:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 16237.0,
+      "forecast_mw": 18103.0,
+      "error_mw": 1866.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-23T11:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 16421.0,
+      "forecast_mw": 18248.0,
+      "error_mw": 1827.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-23T12:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 16582.5,
+      "forecast_mw": 18355.0,
+      "error_mw": 1772.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-23T13:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 16612.5,
+      "forecast_mw": 18435.0,
+      "error_mw": 1822.5,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-23T14:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 16976.0,
+      "forecast_mw": 18438.0,
+      "error_mw": 1462.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-23T15:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 17322.0,
+      "forecast_mw": 18380.0,
+      "error_mw": 1058.0,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-23T16:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 17344.0,
+      "forecast_mw": 18339.0,
+      "error_mw": 995.0,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-23T17:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 17267.5,
+      "forecast_mw": 18334.0,
+      "error_mw": 1066.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-23T18:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 17358.5,
+      "forecast_mw": 18385.0,
+      "error_mw": 1026.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-23T19:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 17465.0,
+      "forecast_mw": 18400.0,
+      "error_mw": 935.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-23T20:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 17418.0,
+      "forecast_mw": 18277.0,
+      "error_mw": 859.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-23T21:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 17079.0,
+      "forecast_mw": 18013.0,
+      "error_mw": 934.0,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-23T22:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 16585.0,
+      "forecast_mw": 17726.0,
+      "error_mw": 1141.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-23T23:00:00+00:00",
+      "publish_time": "2026-01-22T07:30:00Z",
+      "actual_mw": 16055.0,
+      "forecast_mw": 17471.0,
+      "error_mw": 1416.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-24T00:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 15668.0,
+      "forecast_mw": 18097.0,
+      "error_mw": 2429.0,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-24T01:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 15251.0,
+      "forecast_mw": 17889.0,
+      "error_mw": 2638.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-24T02:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 15101.5,
+      "forecast_mw": 17799.0,
+      "error_mw": 2697.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-24T03:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 15419.5,
+      "forecast_mw": 17794.0,
+      "error_mw": 2374.5,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-24T04:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 15406.5,
+      "forecast_mw": 17807.0,
+      "error_mw": 2400.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-24T05:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 15080.0,
+      "forecast_mw": 17794.0,
+      "error_mw": 2714.0,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-24T06:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 14481.0,
+      "forecast_mw": 17793.0,
+      "error_mw": 3312.0,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-24T07:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 14543.5,
+      "forecast_mw": 17827.0,
+      "error_mw": 3283.5,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-24T08:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 14265.0,
+      "forecast_mw": 17818.0,
+      "error_mw": 3553.0,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-24T09:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 14472.5,
+      "forecast_mw": 17700.0,
+      "error_mw": 3227.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-24T10:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 14829.0,
+      "forecast_mw": 17567.0,
+      "error_mw": 2738.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-24T11:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 14665.0,
+      "forecast_mw": 17440.0,
+      "error_mw": 2775.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-24T12:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 14539.5,
+      "forecast_mw": 17263.0,
+      "error_mw": 2723.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-24T13:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 14932.5,
+      "forecast_mw": 17119.0,
+      "error_mw": 2186.5,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-24T14:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 15705.0,
+      "forecast_mw": 17119.0,
+      "error_mw": 1414.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-24T15:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 16576.5,
+      "forecast_mw": 17294.0,
+      "error_mw": 717.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-24T16:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 17208.0,
+      "forecast_mw": 17522.0,
+      "error_mw": 314.0,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-24T17:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 17609.5,
+      "forecast_mw": 17757.0,
+      "error_mw": 147.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-24T18:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 17755.5,
+      "forecast_mw": 18049.0,
+      "error_mw": 293.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-24T19:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 17612.0,
+      "forecast_mw": 18337.0,
+      "error_mw": 725.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-24T20:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 17726.5,
+      "forecast_mw": 18429.0,
+      "error_mw": 702.5,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-24T21:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 17536.5,
+      "forecast_mw": 18384.0,
+      "error_mw": 847.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-24T22:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 17296.5,
+      "forecast_mw": 18269.0,
+      "error_mw": 972.5,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-24T23:00:00+00:00",
+      "publish_time": "2026-01-23T07:30:00Z",
+      "actual_mw": 17132.0,
+      "forecast_mw": 18168.0,
+      "error_mw": 1036.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-25T00:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 17099.5,
+      "forecast_mw": 19008.0,
+      "error_mw": 1908.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-25T01:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 16522.0,
+      "forecast_mw": 18811.0,
+      "error_mw": 2289.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-25T02:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 15985.5,
+      "forecast_mw": 18628.0,
+      "error_mw": 2642.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-25T03:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 15534.0,
+      "forecast_mw": 18374.0,
+      "error_mw": 2840.0,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-25T04:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 15775.0,
+      "forecast_mw": 18069.0,
+      "error_mw": 2294.0,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-25T05:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 15522.0,
+      "forecast_mw": 17759.0,
+      "error_mw": 2237.0,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-25T06:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 15352.0,
+      "forecast_mw": 17480.0,
+      "error_mw": 2128.0,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-25T07:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 15140.5,
+      "forecast_mw": 17274.0,
+      "error_mw": 2133.5,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-25T08:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 14938.5,
+      "forecast_mw": 17073.0,
+      "error_mw": 2134.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-25T09:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 14663.5,
+      "forecast_mw": 16754.0,
+      "error_mw": 2090.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-25T10:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 14789.5,
+      "forecast_mw": 16366.0,
+      "error_mw": 1576.5,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-25T11:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 14640.0,
+      "forecast_mw": 15889.0,
+      "error_mw": 1249.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-25T12:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 14589.5,
+      "forecast_mw": 15307.0,
+      "error_mw": 717.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-25T13:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 14233.0,
+      "forecast_mw": 14746.0,
+      "error_mw": 513.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-25T14:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 13795.5,
+      "forecast_mw": 14337.0,
+      "error_mw": 541.5,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-25T15:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 13471.5,
+      "forecast_mw": 14087.0,
+      "error_mw": 615.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-25T16:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 12999.5,
+      "forecast_mw": 13934.0,
+      "error_mw": 934.5,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-25T17:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 12571.5,
+      "forecast_mw": 13839.0,
+      "error_mw": 1267.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-25T18:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 11900.5,
+      "forecast_mw": 13692.0,
+      "error_mw": 1791.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-25T19:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 10910.5,
+      "forecast_mw": 13318.0,
+      "error_mw": 2407.5,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-25T20:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 10263.5,
+      "forecast_mw": 12736.0,
+      "error_mw": 2472.5,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-25T21:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 9388.5,
+      "forecast_mw": 12049.0,
+      "error_mw": 2660.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-25T22:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 8342.5,
+      "forecast_mw": 11424.0,
+      "error_mw": 3081.5,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-25T23:00:00+00:00",
+      "publish_time": "2026-01-24T07:30:00Z",
+      "actual_mw": 8026.0,
+      "forecast_mw": 10890.0,
+      "error_mw": 2864.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-26T00:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 7933.5,
+      "forecast_mw": 8594.0,
+      "error_mw": 660.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-26T01:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 7619.5,
+      "forecast_mw": 8406.0,
+      "error_mw": 786.5,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-26T02:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 7793.0,
+      "forecast_mw": 8427.0,
+      "error_mw": 634.0,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-26T03:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 8163.5,
+      "forecast_mw": 8571.0,
+      "error_mw": 407.5,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-26T04:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 7983.0,
+      "forecast_mw": 8681.0,
+      "error_mw": 698.0,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-26T05:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 7738.0,
+      "forecast_mw": 8713.0,
+      "error_mw": 975.0,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-26T06:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 7786.0,
+      "forecast_mw": 8904.0,
+      "error_mw": 1118.0,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-26T07:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 8028.5,
+      "forecast_mw": 9337.0,
+      "error_mw": 1308.5,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-26T08:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 8389.0,
+      "forecast_mw": 9818.0,
+      "error_mw": 1429.0,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-26T09:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 8703.5,
+      "forecast_mw": 10307.0,
+      "error_mw": 1603.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-26T10:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 8847.0,
+      "forecast_mw": 10943.0,
+      "error_mw": 2096.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-26T11:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 9025.5,
+      "forecast_mw": 11594.0,
+      "error_mw": 2568.5,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-26T12:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 9656.5,
+      "forecast_mw": 12134.0,
+      "error_mw": 2477.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-26T13:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 9919.0,
+      "forecast_mw": 12673.0,
+      "error_mw": 2754.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-26T14:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 10834.0,
+      "forecast_mw": 13375.0,
+      "error_mw": 2541.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-26T15:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 11636.5,
+      "forecast_mw": 14155.0,
+      "error_mw": 2518.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-26T16:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 11380.5,
+      "forecast_mw": 14765.0,
+      "error_mw": 3384.5,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-26T17:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 11497.5,
+      "forecast_mw": 15269.0,
+      "error_mw": 3771.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-26T18:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 12438.5,
+      "forecast_mw": 15908.0,
+      "error_mw": 3469.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-26T19:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 13303.5,
+      "forecast_mw": 16402.0,
+      "error_mw": 3098.5,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-26T20:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 14424.0,
+      "forecast_mw": 16835.0,
+      "error_mw": 2411.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-26T21:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 15273.5,
+      "forecast_mw": 17588.0,
+      "error_mw": 2314.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-26T22:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 15776.5,
+      "forecast_mw": 18098.0,
+      "error_mw": 2321.5,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-26T23:00:00+00:00",
+      "publish_time": "2026-01-25T07:30:00Z",
+      "actual_mw": 16407.0,
+      "forecast_mw": 18601.0,
+      "error_mw": 2194.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-27T00:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 16995.5,
+      "forecast_mw": 19024.0,
+      "error_mw": 2028.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-27T01:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 17108.0,
+      "forecast_mw": 19335.0,
+      "error_mw": 2227.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-27T02:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 17322.5,
+      "forecast_mw": 19682.0,
+      "error_mw": 2359.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-27T03:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 17228.5,
+      "forecast_mw": 20043.0,
+      "error_mw": 2814.5,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-27T04:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 17067.0,
+      "forecast_mw": 20345.0,
+      "error_mw": 3278.0,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-27T05:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 16954.5,
+      "forecast_mw": 20582.0,
+      "error_mw": 3627.5,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-27T06:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 16910.0,
+      "forecast_mw": 20733.0,
+      "error_mw": 3823.0,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-27T07:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 17161.0,
+      "forecast_mw": 20869.0,
+      "error_mw": 3708.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-27T08:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 17149.0,
+      "forecast_mw": 20921.0,
+      "error_mw": 3772.0,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-27T09:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 17446.5,
+      "forecast_mw": 20924.0,
+      "error_mw": 3477.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-27T10:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 17513.0,
+      "forecast_mw": 20910.0,
+      "error_mw": 3397.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-27T11:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 17363.0,
+      "forecast_mw": 20907.0,
+      "error_mw": 3544.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-27T12:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 17509.0,
+      "forecast_mw": 20845.0,
+      "error_mw": 3336.0,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-27T13:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 17534.0,
+      "forecast_mw": 20709.0,
+      "error_mw": 3175.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-27T14:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 17134.5,
+      "forecast_mw": 20517.0,
+      "error_mw": 3382.5,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-27T15:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 16943.0,
+      "forecast_mw": 20278.0,
+      "error_mw": 3335.0,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-27T16:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 16917.0,
+      "forecast_mw": 19979.0,
+      "error_mw": 3062.0,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-27T17:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 16491.5,
+      "forecast_mw": 19630.0,
+      "error_mw": 3138.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-27T18:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 16028.5,
+      "forecast_mw": 19318.0,
+      "error_mw": 3289.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-27T19:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 15596.0,
+      "forecast_mw": 19016.0,
+      "error_mw": 3420.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-27T20:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 15021.5,
+      "forecast_mw": 18681.0,
+      "error_mw": 3659.5,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-27T21:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 13942.0,
+      "forecast_mw": 18374.0,
+      "error_mw": 4432.0,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-27T22:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 12997.0,
+      "forecast_mw": 18025.0,
+      "error_mw": 5028.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-27T23:00:00+00:00",
+      "publish_time": "2026-01-26T07:30:00Z",
+      "actual_mw": 11472.0,
+      "forecast_mw": 17656.0,
+      "error_mw": 6184.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-28T00:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 10325.5,
+      "forecast_mw": 15208.0,
+      "error_mw": 4882.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-28T01:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 8578.0,
+      "forecast_mw": 14248.0,
+      "error_mw": 5670.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-28T02:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 7477.5,
+      "forecast_mw": 13397.0,
+      "error_mw": 5919.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-28T03:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 6371.5,
+      "forecast_mw": 12620.0,
+      "error_mw": 6248.5,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-28T04:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 5509.0,
+      "forecast_mw": 11780.0,
+      "error_mw": 6271.0,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-28T05:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 5392.5,
+      "forecast_mw": 10987.0,
+      "error_mw": 5594.5,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-28T06:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 5248.5,
+      "forecast_mw": 10372.0,
+      "error_mw": 5123.5,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-28T07:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 4658.5,
+      "forecast_mw": 9983.0,
+      "error_mw": 5324.5,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-28T08:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 4634.5,
+      "forecast_mw": 9887.0,
+      "error_mw": 5252.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-28T09:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 4398.5,
+      "forecast_mw": 9890.0,
+      "error_mw": 5491.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-28T10:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 4556.0,
+      "forecast_mw": 9741.0,
+      "error_mw": 5185.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-28T11:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 4721.0,
+      "forecast_mw": 9347.0,
+      "error_mw": 4626.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-28T12:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 4857.5,
+      "forecast_mw": 9031.0,
+      "error_mw": 4173.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-28T13:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 4541.5,
+      "forecast_mw": 9054.0,
+      "error_mw": 4512.5,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-28T14:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 4423.0,
+      "forecast_mw": 9249.0,
+      "error_mw": 4826.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-28T15:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 4349.0,
+      "forecast_mw": 9634.0,
+      "error_mw": 5285.0,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-28T16:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 5086.5,
+      "forecast_mw": 10151.0,
+      "error_mw": 5064.5,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-28T17:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 5382.0,
+      "forecast_mw": 10839.0,
+      "error_mw": 5457.0,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-28T18:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 5805.0,
+      "forecast_mw": 11459.0,
+      "error_mw": 5654.0,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-28T19:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 5945.5,
+      "forecast_mw": 11708.0,
+      "error_mw": 5762.5,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-28T20:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 6073.0,
+      "forecast_mw": 11839.0,
+      "error_mw": 5766.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-28T21:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 6022.5,
+      "forecast_mw": 12032.0,
+      "error_mw": 6009.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-28T22:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 6688.0,
+      "forecast_mw": 12274.0,
+      "error_mw": 5586.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-28T23:00:00+00:00",
+      "publish_time": "2026-01-27T07:30:00Z",
+      "actual_mw": 7190.5,
+      "forecast_mw": 12500.0,
+      "error_mw": 5309.5,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-29T00:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 7591.0,
+      "forecast_mw": 9124.0,
+      "error_mw": 1533.0,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-29T01:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 7989.5,
+      "forecast_mw": 9229.0,
+      "error_mw": 1239.5,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-29T02:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 7893.0,
+      "forecast_mw": 9319.0,
+      "error_mw": 1426.0,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-29T03:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 7858.0,
+      "forecast_mw": 9540.0,
+      "error_mw": 1682.0,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-29T04:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 8136.0,
+      "forecast_mw": 9727.0,
+      "error_mw": 1591.0,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-29T05:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 8441.5,
+      "forecast_mw": 9925.0,
+      "error_mw": 1483.5,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-29T06:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 9062.5,
+      "forecast_mw": 10298.0,
+      "error_mw": 1235.5,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-29T07:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 9605.0,
+      "forecast_mw": 10705.0,
+      "error_mw": 1100.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-29T08:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 10052.5,
+      "forecast_mw": 11184.0,
+      "error_mw": 1131.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-29T09:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 9865.5,
+      "forecast_mw": 11624.0,
+      "error_mw": 1758.5,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-29T10:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 9692.0,
+      "forecast_mw": 11870.0,
+      "error_mw": 2178.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-29T11:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 10029.0,
+      "forecast_mw": 12004.0,
+      "error_mw": 1975.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-29T12:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 10032.5,
+      "forecast_mw": 12068.0,
+      "error_mw": 2035.5,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-29T13:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 9786.0,
+      "forecast_mw": 12048.0,
+      "error_mw": 2262.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-29T14:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 9739.5,
+      "forecast_mw": 12094.0,
+      "error_mw": 2354.5,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-29T15:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 9993.5,
+      "forecast_mw": 12322.0,
+      "error_mw": 2328.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-29T16:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 10672.0,
+      "forecast_mw": 12658.0,
+      "error_mw": 1986.0,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-29T17:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 11457.5,
+      "forecast_mw": 13086.0,
+      "error_mw": 1628.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-29T18:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 11965.0,
+      "forecast_mw": 13568.0,
+      "error_mw": 1603.0,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-29T19:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 12304.5,
+      "forecast_mw": 14032.0,
+      "error_mw": 1727.5,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-29T20:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 12745.0,
+      "forecast_mw": 14478.0,
+      "error_mw": 1733.0,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-29T21:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 12945.5,
+      "forecast_mw": 14832.0,
+      "error_mw": 1886.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-29T22:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 13263.5,
+      "forecast_mw": 15150.0,
+      "error_mw": 1886.5,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-29T23:00:00+00:00",
+      "publish_time": "2026-01-28T07:30:00Z",
+      "actual_mw": 13499.0,
+      "forecast_mw": 15471.0,
+      "error_mw": 1972.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-30T00:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 13565.5,
+      "forecast_mw": 16290.0,
+      "error_mw": 2724.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-30T01:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 14071.0,
+      "forecast_mw": 16669.0,
+      "error_mw": 2598.0,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-30T02:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 14653.5,
+      "forecast_mw": 17021.0,
+      "error_mw": 2367.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-30T03:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 14987.5,
+      "forecast_mw": 17264.0,
+      "error_mw": 2276.5,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-30T04:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 15555.5,
+      "forecast_mw": 17442.0,
+      "error_mw": 1886.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-30T05:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 15543.5,
+      "forecast_mw": 17583.0,
+      "error_mw": 2039.5,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-30T06:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 15792.5,
+      "forecast_mw": 17691.0,
+      "error_mw": 1898.5,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-30T07:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 16461.5,
+      "forecast_mw": 17823.0,
+      "error_mw": 1361.5,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-30T08:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 16454.5,
+      "forecast_mw": 17990.0,
+      "error_mw": 1535.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-30T09:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 16233.0,
+      "forecast_mw": 18066.0,
+      "error_mw": 1833.0,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-30T10:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 16252.0,
+      "forecast_mw": 17999.0,
+      "error_mw": 1747.0,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-30T11:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 16136.5,
+      "forecast_mw": 17823.0,
+      "error_mw": 1686.5,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-30T12:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 15695.0,
+      "forecast_mw": 17555.0,
+      "error_mw": 1860.0,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-30T13:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 15586.0,
+      "forecast_mw": 17251.0,
+      "error_mw": 1665.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-30T14:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 15709.5,
+      "forecast_mw": 17010.0,
+      "error_mw": 1300.5,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-30T15:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 15700.5,
+      "forecast_mw": 16897.0,
+      "error_mw": 1196.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-30T16:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 16004.0,
+      "forecast_mw": 16873.0,
+      "error_mw": 869.0,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-30T17:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 16351.5,
+      "forecast_mw": 16883.0,
+      "error_mw": 531.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-30T18:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 16615.5,
+      "forecast_mw": 17062.0,
+      "error_mw": 446.5,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-30T19:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 16754.5,
+      "forecast_mw": 17007.0,
+      "error_mw": 252.5,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-30T20:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 16715.5,
+      "forecast_mw": 16897.0,
+      "error_mw": 181.5,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-30T21:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 16722.0,
+      "forecast_mw": 16780.0,
+      "error_mw": 58.0,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-30T22:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 16575.0,
+      "forecast_mw": 16655.0,
+      "error_mw": 80.0,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-30T23:00:00+00:00",
+      "publish_time": "2026-01-29T07:30:00Z",
+      "actual_mw": 15954.0,
+      "forecast_mw": 16480.0,
+      "error_mw": 526.0,
+      "lead_hours": 39.5
+    },
+    {
+      "start_time": "2026-01-31T00:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 15536.5,
+      "forecast_mw": 16277.0,
+      "error_mw": 740.5,
+      "lead_hours": 16.5
+    },
+    {
+      "start_time": "2026-01-31T01:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 14739.5,
+      "forecast_mw": 15964.0,
+      "error_mw": 1224.5,
+      "lead_hours": 17.5
+    },
+    {
+      "start_time": "2026-01-31T02:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 14322.5,
+      "forecast_mw": 15574.0,
+      "error_mw": 1251.5,
+      "lead_hours": 18.5
+    },
+    {
+      "start_time": "2026-01-31T03:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 12934.0,
+      "forecast_mw": 15233.0,
+      "error_mw": 2299.0,
+      "lead_hours": 19.5
+    },
+    {
+      "start_time": "2026-01-31T04:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 12112.5,
+      "forecast_mw": 14917.0,
+      "error_mw": 2804.5,
+      "lead_hours": 20.5
+    },
+    {
+      "start_time": "2026-01-31T05:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 11730.5,
+      "forecast_mw": 14593.0,
+      "error_mw": 2862.5,
+      "lead_hours": 21.5
+    },
+    {
+      "start_time": "2026-01-31T06:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 11426.5,
+      "forecast_mw": 14256.0,
+      "error_mw": 2829.5,
+      "lead_hours": 22.5
+    },
+    {
+      "start_time": "2026-01-31T07:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 11341.0,
+      "forecast_mw": 14008.0,
+      "error_mw": 2667.0,
+      "lead_hours": 23.5
+    },
+    {
+      "start_time": "2026-01-31T08:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 11458.5,
+      "forecast_mw": 13797.0,
+      "error_mw": 2338.5,
+      "lead_hours": 24.5
+    },
+    {
+      "start_time": "2026-01-31T09:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 10886.0,
+      "forecast_mw": 13478.0,
+      "error_mw": 2592.0,
+      "lead_hours": 25.5
+    },
+    {
+      "start_time": "2026-01-31T10:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 9695.5,
+      "forecast_mw": 13013.0,
+      "error_mw": 3317.5,
+      "lead_hours": 26.5
+    },
+    {
+      "start_time": "2026-01-31T11:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 9067.0,
+      "forecast_mw": 12421.0,
+      "error_mw": 3354.0,
+      "lead_hours": 27.5
+    },
+    {
+      "start_time": "2026-01-31T12:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 8740.0,
+      "forecast_mw": 11816.0,
+      "error_mw": 3076.0,
+      "lead_hours": 28.5
+    },
+    {
+      "start_time": "2026-01-31T13:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 8556.0,
+      "forecast_mw": 11319.0,
+      "error_mw": 2763.0,
+      "lead_hours": 29.5
+    },
+    {
+      "start_time": "2026-01-31T14:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 8033.0,
+      "forecast_mw": 11029.0,
+      "error_mw": 2996.0,
+      "lead_hours": 30.5
+    },
+    {
+      "start_time": "2026-01-31T15:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 8677.5,
+      "forecast_mw": 11088.0,
+      "error_mw": 2410.5,
+      "lead_hours": 31.5
+    },
+    {
+      "start_time": "2026-01-31T16:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 8848.0,
+      "forecast_mw": 11262.0,
+      "error_mw": 2414.0,
+      "lead_hours": 32.5
+    },
+    {
+      "start_time": "2026-01-31T17:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 8749.5,
+      "forecast_mw": 11404.0,
+      "error_mw": 2654.5,
+      "lead_hours": 33.5
+    },
+    {
+      "start_time": "2026-01-31T18:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 8385.0,
+      "forecast_mw": 11466.0,
+      "error_mw": 3081.0,
+      "lead_hours": 34.5
+    },
+    {
+      "start_time": "2026-01-31T19:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 8499.0,
+      "forecast_mw": 11302.0,
+      "error_mw": 2803.0,
+      "lead_hours": 35.5
+    },
+    {
+      "start_time": "2026-01-31T20:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 8828.5,
+      "forecast_mw": 11040.0,
+      "error_mw": 2211.5,
+      "lead_hours": 36.5
+    },
+    {
+      "start_time": "2026-01-31T21:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 9202.5,
+      "forecast_mw": 10848.0,
+      "error_mw": 1645.5,
+      "lead_hours": 37.5
+    },
+    {
+      "start_time": "2026-01-31T22:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 9397.5,
+      "forecast_mw": 10748.0,
+      "error_mw": 1350.5,
+      "lead_hours": 38.5
+    },
+    {
+      "start_time": "2026-01-31T23:00:00+00:00",
+      "publish_time": "2026-01-30T07:30:00Z",
+      "actual_mw": 8989.5,
+      "forecast_mw": 10667.0,
+      "error_mw": 1677.5,
+      "lead_hours": 39.5
+    }
+  ]
+}
