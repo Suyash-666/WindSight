@@ -211,6 +211,13 @@ AI tools were used as development assistance during the project for understandin
 
 Data ingestion, validation, forecast selection methodology, analytics calculations, API integration, and application behaviour were tested during development. The developer remains responsible for reviewing and validating the final implementation and results.
 
+## Live Deployment
+
+- **Frontend Dashboard:** https://wind-sight-zeta.vercel.app/
+- **Backend API:** https://windsight-api-0q4n.onrender.com
+- **API Documentation:** https://windsight-api-0q4n.onrender.com/docs
+- **Backend Health Check:** https://windsight-api-0q4n.onrender.com/api/health
+
 ## Future Improvements
 
 - Add automated scheduled data ingestion.
